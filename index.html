@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Promo Spesial — Toko Bunga Premium Produk Terbaik Untuk Anda!</title>
+
+<style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f7f7f7; color:#333; }
+    .container { max-width: 750px; margin:auto; background:#fff; padding:20px; }
+    
+    h1 { text-align:center; font-size:26px; margin:15px 0; line-height:1.3; }
+
+    /* HERO IMAGE */
+    .hero img { 
+        width:100%; 
+        height:auto; 
+        border-radius:10px; 
+        display:block;
+        margin:auto;
+    }
+
+    /* PRICE BOX */
+    .price-box {
+        background:#ffe8b3; 
+        padding:20px; 
+        border-radius:12px; 
+        margin:25px 0; 
+        text-align:center;
+    }
+    .price { font-size:32px; font-weight:bold; color:#d9534f; }
+
+    /* FIXED BUTTON */
+    .btn-order {
+        display:block;
+        padding:15px;
+        background:#28a745;
+        color:white;
+        font-size:20px;
+        font-weight:bold;
+        text-align:center;
+        border-radius:10px;
+        text-decoration:none;
+        margin-top:15px;
+    }
+
+    .section { margin-top:30px; }
+    .section h2 { font-size:22px; margin-bottom:10px; }
+
+    .features ul { padding-left:20px; }
+
+    /* TESTIMONI */
+    .testi {
+        background:#f1f1f1; 
+        padding:15px;
+        border-radius:10px; 
+        margin-bottom:15px;
+    }
+    /* === POPUP GAMBAR === */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.popup-box {
+    position: relative;
+    max-width: 90%;
+}
+
+.popup-box img {
+    width: 100%;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.popup-close {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: red;
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* === POPUP FULL SCREEN MOBILE === */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.popup-box {
+    width: 95%;
+    max-width: 420px; /* ukuran maksimal HP */
+}
+
+.popup-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.popup-close {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    background: red;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 30px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HERO GAMBAR TUNGGAL -->
+    <div class="hero">
+        <img src="img/banner1.jpg" alt="Produk">
+    </div>
+
+    <h1>Promo Spesial — Toko Bunga Produk Terbaik Untuk Anda!</h1>
+
+    <!-- PRICE BOX -->
+    <div class="price-box">
+        <div class="price">Rp 900.000</div>
+        <div>Harga Normal: <strike>Rp 1.300.000</strike></div>
+        <small>Promo terbatas hari ini!</small>
+
+        <a href="" class="btn-order">Pesan Sekarang</a>
+    </div>
+
+    <!-- KEUNGGULAN -->
+    <div class="section features">
+        <h2>Kenapa Harus Pilih Produk Ini?</h2>
+        <ul>
+            <li>Kualitas premium, tahan lama, dan bergaransi.</li>
+            <li>Harga hemat, kualitas lebih tinggi dari kompetitor.</li>
+            <li>Pengiriman cepat + aman.</li>
+            <li>Cocok untuk pemula maupun profesional.</li>
+            <li>Sudah dipakai lebih dari 10.000 pelanggan.</li>
+        </ul>
+    </div>
+
+    <!-- MANFAAT -->
+    <div class="section">
+        <h2>Manfaat yang Akan Kamu Dapatkan</h2>
+        <p>
+            Produk ini dirancang untuk memberikan hasil maksimal. 
+            Sangat cocok untuk siapa pun yang ingin mendapatkan solusi cepat, 
+            praktis, dan efektif sepanjang hari.
+        </p>
+    </div>
+
+    <!-- TESTIMONI -->
+    <div class="section">
+        <h2>Testimoni Pembeli</h2>
+
+        <div class="testi">⭐⭐⭐⭐⭐<br>
+            "Barangnya bagus banget! Lebih dari ekspektasi. Pasti repeat order!"
+            <br>— Siti Fatimah, Jakarta
+        </div>
+
+        <div class="testi">⭐⭐⭐⭐⭐<br>
+            "Produk berkualitas, harga oke, pengiriman cepat!"
+            <br>— Dimas, Sumedang
+        </div>
+    </div>
+
+    <a href="" class="btn-order">Pesan Sekarang</a>
+
+</div>
+</div>
+<!-- POPUP PROMO -->
+<div class="popup-overlay" id="popup">
+    <div class="popup-box">
+        <div class="popup-close" onclick="closePopup()">×</div>
+
+        <!-- GANTI LINK & GAMBAR -->
+        <a href="https://webutama.com">
+            <img src="img/banner1.jpg" alt="Popup Promo">
+        </a>
+    </div>
+</div>
+<script>
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+<!-- POPUP PROMO -->
+<div class="popup-overlay" id="popup">
+    <div class="popup-box">
+        <div class="popup-close" onclick="closePopup()">×</div>
+
+        <!-- GANTI LINK & GAMBAR -->
+        <a href="https://webutama.com">
+            <img src="img/banner1" alt="Popup Promo">
+        </a>
+    </div>
+</div>
+</script>
+<script>
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+</body>
